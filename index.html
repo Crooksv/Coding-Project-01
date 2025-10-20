@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Feedback</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="bg">
+    <main>
+      <h1>Feedback</h1>
+
+      <form id="form" novalidate>
+        <label for="u">Name</label>
+        <input id="u" name="name" type="text" placeholder="Jane Doe" required data-max="50" data-tip="Enter your full name." />
+        <small class="count" data-for="u">0/50</small>
+        <p class="err" id="e-u" hidden>Enter your name.</p>
+
+        <label for="m">Email</label>
+        <input id="m" name="email" type="email" placeholder="you@example.com" required data-max="100" data-tip="We use this to label your feedback." />
+        <small class="count" data-for="m">0/100</small>
+        <p class="err" id="e-m" hidden>Enter a valid email.</p>
+
+        <label for="c">Comments</label>
+        <textarea id="c" name="comments" rows="5" placeholder="Your thoughts…" required data-max="300" data-tip="Max 300 characters."></textarea>
+        <small class="count" data-for="c">0/300</small>
+        <p class="err" id="e-c" hidden>Enter a comment.</p>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <h2>Submitted</h2>
+      <div id="feedback-display"></div>
+    </main>
+  </div>
+
+  <div id="tip" hidden></div>
+  <script src="cp_1.js"></script>
+</body>
+</html>
